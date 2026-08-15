@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "experiment": "CP-AnemiC",
+  "classes": [
+    "Non-Anemic",
+    "Anemic"
+  ],
+  "input": {
+    "size": 224,
+    "layout": "RGB",
+    "range": "0-255",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "preprocess": {
+    "roi": "CIE-Lab a* >= P80 AND S > 35 AND 40 < V < 250; morphological open+close 9x9; fill holes; largest connected component; bounding box dilated 8%; fallback = central 70% crop",
+    "illumination": "CLAHE on the L channel only, clipLimit 2.0, tiles 8x8",
+    "resize": 224
+  },
+  "decision_threshold": 0.71875,
+  "reported": {
+    "model": "RF + Swin-T",
+    "holdout_accuracy_pct": 91.5888,
+    "holdout_sensitivity_pct": 87.5,
+    "holdout_specificity_pct": 97.6744,
+    "holdout_auc_pct": 96.3663,
+    "cv_accuracy_pct": 81.1268,
+    "cv_accuracy_ci": [
+      78.3099,
+      83.9437
+    ],
+    "cv_n_images": 710
+  },
+  "severity_bands": [
+    {
+      "name": "Severe",
+      "hb_min": null,
+      "hb_max": 8.0,
+      "advice": "Severe anemia likely. Seek medical care promptly for a confirmatory blood test and treatment."
+    },
+    {
+      "name": "Moderate",
+      "hb_min": 8.0,
+      "hb_max": 11.0,
+      "advice": "Moderate anemia likely. See a clinician for a confirmatory blood test; iron supplementation and investigation of the underlying cause are usually needed."
+    },
+    {
+      "name": "Mild",
+      "hb_min": 11.0,
+      "hb_max": 12.0,
+      "advice": "Mild anemia likely. Increase dietary iron (leafy greens, legumes, red meat) with vitamin C; recheck haemoglobin in about 3 months."
+    },
+    {
+      "name": "Normal",
+      "hb_min": 12.0,
+      "hb_max": null,
+      "advice": "No anemia detected. Maintain a balanced diet; rescreen if symptoms appear."
+    }
+  ],
+  "disclaimer": "Screening aid only. Not a diagnosis. A confirmatory laboratory haemoglobin test is required before any treatment decision."
+}

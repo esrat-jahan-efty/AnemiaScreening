@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#B4324A</color>
+    <color name="brand_dark">#7E1F32</color>
+    <color name="brand_light">#F6E7EA</color>
+    <color name="accent">#3C6E9F</color>
+
+    <color name="bg">#FFF9FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#1E1B1C</color>
+    <color name="muted">#6E6469</color>
+    <color name="outline">#E6DADE</color>
+
+    <color name="ok">#2E7D52</color>
+    <color name="ok_bg">#E4F3EA</color>
+    <color name="warn">#B26A00</color>
+    <color name="warn_bg">#FDF0DC</color>
+    <color name="danger">#B3261E</color>
+    <color name="danger_bg">#FBE6E4</color>
+
+    <color name="white">#FFFFFF</color>
+
+    <!-- severity scale: pale track for the three inactive bands, saturated fill
+         for whichever band the result lands in -->
+    <color name="sev_severe_pale">#F6DEDC</color>
+    <color name="sev_moderate_pale">#F3E3CE</color>
+    <color name="sev_mild_pale">#EFE4C8</color>
+    <color name="sev_normal_pale">#D9E9DE</color>
+    <color name="sev_severe_on">#B3261E</color>
+    <color name="sev_moderate_on">#A85B00</color>
+    <color name="sev_mild_on">#B26A00</color>
+    <color name="sev_normal_on">#2E7D52</color>
+</resources>

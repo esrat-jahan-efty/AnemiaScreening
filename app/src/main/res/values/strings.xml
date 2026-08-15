@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AnemiaScreen</string>
+
+    <string name="tagline">Non-invasive anemia screening from the palpebral conjunctiva</string>
+    <string name="placeholder_title">No photo yet</string>
+    <string name="placeholder_sub">Take or choose a close-up of the inner surface of your lower eyelid</string>
+
+    <string name="btn_camera">Camera</string>
+    <string name="btn_gallery">Gallery</string>
+    <string name="btn_analyse">Analyse</string>
+    <string name="analysing">Analysing…</string>
+
+    <string name="how_title">How to take a good photo</string>
+    <string name="how_body">1. Gently pull your lower eyelid down with a clean finger.\n2. Fill the frame with the red inner surface.\n3. Use bright, indirect daylight — no flash, no shadows.\n4. Hold steady about 10–15 cm away.</string>
+
+    <string name="disclaimer">Screening aid only — not a diagnosis. A laboratory haemoglobin test is required before any treatment decision.</string>
+
+    <string name="res_title">Screening result</string>
+    <string name="lbl_confidence">Confidence</string>
+    <string name="lbl_prob">Probability of anemia</string>
+    <string name="lbl_hb">Estimated haemoglobin</string>
+    <string name="lbl_severity">Estimated severity</string>
+    <string name="lbl_advice">What you should do</string>
+    <string name="lbl_roi">Analysed region</string>
+    <string name="btn_again">Screen another photo</string>
+
+    <string name="lvl_unlikely">Unlikely</string>
+    <string name="lvl_borderline">Borderline</string>
+    <string name="lvl_likely">Likely</string>
+    <string name="lvl_very_likely">Very likely</string>
+
+    <string name="sev_severe">Severe</string>
+    <string name="sev_moderate">Moderate</string>
+    <string name="sev_mild">Mild</string>
+    <string name="sev_normal">Normal</string>
+    <string name="sev_note">Estimated from the colour of the conjunctiva, not from a haemoglobin measurement. Only a blood test can grade anemia.</string>
+
+    <!-- ===================== records ===================== -->
+    <string name="btn_records">Saved records</string>
+    <string name="btn_save_record">Save to records</string>
+    <string name="btn_saved">Saved to records</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_close">Close</string>
+    <string name="btn_back">Back</string>
+
+    <string name="records_title">Records</string>
+    <string name="records_hint">Press and hold a record to edit or delete it.</string>
+    <string name="records_hint_backup">Press and hold to edit or delete. Backup: %1$s</string>
+
+    <string name="btn_export">Export</string>
+    <string name="btn_import">Import</string>
+    <string name="export_done">Exported %1$d records.</string>
+    <string name="export_failed">Could not write that file. Try another folder.</string>
+    <string name="export_nothing">There is nothing to export yet.</string>
+    <string name="import_done">Imported %1$d records. %2$d were already here.</string>
+    <string name="import_failed">Import failed</string>
+    <string name="records_empty_title">No records yet</string>
+    <string name="records_empty_sub">Screen a photo, then tap “Save to records” on the result to keep it here.</string>
+
+    <string name="dlg_save_title">Save this screening</string>
+    <string name="dlg_edit_title">Edit details</string>
+    <string name="dlg_delete_title">Delete record?</string>
+    <string name="dlg_delete_body">%1$s will be removed from your records. This cannot be undone.</string>
+
+    <string name="act_edit">Edit details</string>
+    <string name="act_delete">Delete</string>
+    <string name="saved_toast">Saved %1$s to records</string>
+    <string name="deleted_toast">Record deleted</string>
+
+    <string name="verdict_anemic">Anemic</string>
+    <string name="verdict_clear">Not anemic</string>
+
+    <string name="fld_name">Name</string>
+    <string name="fld_age">Age</string>
+    <string name="fld_sex">Sex</string>
+    <string name="fld_date">Date</string>
+    <string name="sex_male">Male</string>
+    <string name="sex_female">Female</string>
+
+    <string name="perm_camera_denied">Camera permission is needed to take a photo. You can still choose one from the gallery.</string>
+    <string name="err_load">Could not read that image. Please try another one.</string>
+    <string name="err_model">Could not load the model. Please reinstall the app.</string>
+
+    <string name="consent_title">Before you start</string>
+    <string name="consent_body">AnemiaScreen estimates the likelihood of anemia from the colour of your inner eyelid. It is a research prototype, not a medical device.\n\nIt was validated on 107 held-out images from a Ghanaian clinical dataset, where it was correct about 88% of the time. Its accuracy on photos from your own phone has not been measured and will be lower.\n\nIt can be wrong in both directions. A \"no signs of anemia\" result does not mean you are healthy, and it cannot detect severe anemia reliably.\n\nNever use this app to decide whether to seek care. If you feel tired, breathless, dizzy or look pale, see a clinician regardless of what this screen says.</string>
+    <string name="consent_agree">I understand</string>
+    <string name="consent_exit">Exit</string>
+</resources>

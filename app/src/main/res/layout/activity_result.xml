@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/res_title"
+            style="@style/Label" />
+
+        <!-- ================= verdict ================= -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/verdictCard"
+            style="@style/CardBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <TextView
+                    android:id="@+id/headline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/on_surface" />
+
+                <!-- probability bar -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="@string/lbl_prob"
+                    style="@style/Label" />
+
+                <TextView
+                    android:id="@+id/probValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="34sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/brand" />
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/probBar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:max="1000"
+                    app:trackThickness="12dp"
+                    app:trackCornerRadius="6dp"
+                    app:indicatorColor="@color/brand"
+                    app:trackColor="@color/brand_light" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ================= estimated severity ================= -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/severityCard"
+            style="@style/CardBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/lbl_severity"
+                    style="@style/Label" />
+
+                <TextView
+                    android:id="@+id/severityValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/on_surface" />
+
+                <!-- Four segments, each weighted to the width of the band it
+                     stands for, so the bar is a true scale rather than four
+                     equal blocks. The band the score falls in is filled with a
+                     saturated tone, the rest stay pale. -->
+                <LinearLayout
+                    android:id="@+id/sevBarRow"
+                    android:layout_width="match_parent"
+                    android:layout_height="10dp"
+                    android:layout_marginTop="16dp"
+                    android:orientation="horizontal"
+                    android:baselineAligned="false">
+
+                    <View android:id="@+id/sevBarSevere"
+                        android:layout_width="0dp" android:layout_height="match_parent"
+                        android:layout_marginEnd="3dp"
+                        android:background="@color/sev_severe_pale" />
+                    <View android:id="@+id/sevBarModerate"
+                        android:layout_width="0dp" android:layout_height="match_parent"
+                        android:layout_marginEnd="3dp"
+                        android:background="@color/sev_moderate_pale" />
+                    <View android:id="@+id/sevBarMild"
+                        android:layout_width="0dp" android:layout_height="match_parent"
+                        android:layout_marginEnd="3dp"
+                        android:background="@color/sev_mild_pale" />
+                    <View android:id="@+id/sevBarNormal"
+                        android:layout_width="0dp" android:layout_height="match_parent"
+                        android:background="@color/sev_normal_pale" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/sevLabelRow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:orientation="horizontal"
+                    android:baselineAligned="false">
+
+                    <TextView android:id="@+id/sevSevere"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:text="@string/sev_severe"
+                        android:textSize="12sp" android:textColor="@color/muted" />
+                    <TextView android:id="@+id/sevModerate"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:text="@string/sev_moderate"
+                        android:textSize="12sp" android:gravity="center"
+                        android:textColor="@color/muted" />
+                    <TextView android:id="@+id/sevMild"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:text="@string/sev_mild"
+                        android:textSize="12sp" android:gravity="center"
+                        android:textColor="@color/muted" />
+                    <TextView android:id="@+id/sevNormal"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:text="@string/sev_normal"
+                        android:textSize="12sp" android:gravity="end"
+                        android:textColor="@color/muted" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="@string/sev_note"
+                    android:textSize="12sp"
+                    android:textColor="@color/muted"
+                    android:lineSpacingMultiplier="1.3" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ================= quality warning ================= -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/qualityCard"
+            style="@style/CardBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:visibility="gone"
+            app:cardBackgroundColor="@color/warn_bg"
+            app:strokeColor="@color/warn">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Low confidence"
+                    android:textStyle="bold"
+                    android:textColor="@color/warn" />
+
+                <TextView
+                    android:id="@+id/qualityText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/on_surface"
+                    android:textSize="14sp"
+                    android:lineSpacingMultiplier="1.3" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ================= advice ================= -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/adviceCard"
+            style="@style/CardBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/lbl_advice"
+                    style="@style/Label" />
+
+                <TextView
+                    android:id="@+id/actionTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/on_surface" />
+
+                <TextView
+                    android:id="@+id/advice"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="15sp"
+                    android:textColor="@color/on_surface"
+                    android:lineSpacingMultiplier="1.4" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:gravity="center"
+            android:textSize="12sp"
+            android:textColor="@color/muted"
+            android:text="@string/disclaimer" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSave"
+            style="@style/Widget.Material3.Button.OutlinedButton.Icon"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/btn_save_record"
+            android:textSize="16sp"
+            app:icon="@drawable/ic_records"
+            app:cornerRadius="18dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAgain"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/btn_again"
+            android:textSize="16sp"
+            app:cornerRadius="18dp"
+            app:backgroundTint="@color/brand" />
+    </LinearLayout>
+</ScrollView>

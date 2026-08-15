@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Launcher foreground: an eye whose iris is a drop of blood.
+
+  Drawn directly in the 108x108 adaptive-icon viewport rather than scaled up
+  from a 24dp material glyph, so the strokes stay true at every density. All
+  artwork sits inside the central 72dp safe circle, which is the only part a
+  launcher mask is guaranteed to keep.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- eye: two quadratics meeting at the outer corners -->
+    <path
+        android:pathData="M23,54 Q54,10 85,54 Q54,98 23,54 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="9"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round" />
+
+    <!-- blood drop iris: pointed at the top, round at the bottom -->
+    <path
+        android:pathData="M54,43 C50,48 45,53 45,58 C45,63 49,67 54,67 C59,67 63,63 63,58 C63,53 58,48 54,43 Z"
+        android:fillColor="#FFFFFF" />
+</vector>
