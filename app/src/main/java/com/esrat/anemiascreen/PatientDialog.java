@@ -1,12 +1,12 @@
-package com.zikra.anemiascreen;
+package com.esrat.anemiascreen;
 
 import android.app.Activity;
 import android.app.DatePickerDialog;
 import android.text.TextUtils;
 
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
-import com.zikra.anemiascreen.databinding.DialogPatientBinding;
-import com.zikra.anemiascreen.db.ScanRecord;
+import com.esrat.anemiascreen.databinding.DialogPatientBinding;
+import com.esrat.anemiascreen.db.ScanRecord;
 
 import java.text.SimpleDateFormat;
 import java.util.Calendar;

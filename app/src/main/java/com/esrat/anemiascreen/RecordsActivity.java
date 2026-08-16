@@ -1,4 +1,4 @@
-package com.zikra.anemiascreen;
+package com.esrat.anemiascreen;
 
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
@@ -18,11 +18,11 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
 
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
-import com.zikra.anemiascreen.databinding.ActivityRecordsBinding;
-import com.zikra.anemiascreen.databinding.ItemRecordBinding;
-import com.zikra.anemiascreen.db.Backup;
-import com.zikra.anemiascreen.db.RecordsDb;
-import com.zikra.anemiascreen.db.ScanRecord;
+import com.esrat.anemiascreen.databinding.ActivityRecordsBinding;
+import com.esrat.anemiascreen.databinding.ItemRecordBinding;
+import com.esrat.anemiascreen.db.Backup;
+import com.esrat.anemiascreen.db.RecordsDb;
+import com.esrat.anemiascreen.db.ScanRecord;
 
 import java.io.InputStream;
 import java.io.OutputStream;

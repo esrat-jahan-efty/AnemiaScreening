@@ -1,4 +1,4 @@
-package com.zikra.anemiascreen.db;
+package com.esrat.anemiascreen.db;
 
 import android.Manifest;
 import android.content.ContentResolver;
@@ -54,9 +54,9 @@ public final class Backup {
 
     public static final String FOLDER = "AnemiaScreen";
     /** The always-current mirror. Overwritten in place, never accumulates. */
-    public static final String MIRROR_NAME = "anemiascreen-records.zip";
+    public static final String MIRROR_NAME = "com.efty.com.efty.anemiascreen-records.zip";
 
-    private static final String PREFS = "anemiascreen";
+    private static final String PREFS = "com.efty.com.efty.anemiascreen";
     private static final String KEY_MIRROR = "mirror_path";
 
     private static final String CSV = "records.csv";
@@ -75,9 +75,9 @@ public final class Backup {
         public String error;
     }
 
-    /** Suggested name for a manual export, e.g. anemiascreen-records-2026-08-05.zip. */
+    /** Suggested name for a manual export, e.g. com.efty.com.efty.anemiascreen-records-2026-08-05.zip. */
     public static String exportName() {
-        return "anemiascreen-records-"
+        return "com.efty.com.efty.anemiascreen-records-"
                 + new SimpleDateFormat("yyyy-MM-dd", Locale.US).format(new Date()) + ".zip";
     }
 
@@ -221,7 +221,7 @@ public final class Backup {
     }
 
     /**
-     * Rewrites Documents/AnemiaScreen/anemiascreen-records.zip. Call it after
+     * Rewrites Documents/AnemiaScreen/com.efty.com.efty.anemiascreen-records.zip. Call it after
      * every change; failure is not fatal, the register is still in the database.
      *
      * @return the path shown to the user, or null if it could not be written.

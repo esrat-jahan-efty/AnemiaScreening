@@ -1,4 +1,4 @@
-package com.zikra.anemiascreen.ml;
+package com.esrat.anemiascreen.ml;
 
 import android.content.Context;
 import android.graphics.Bitmap;

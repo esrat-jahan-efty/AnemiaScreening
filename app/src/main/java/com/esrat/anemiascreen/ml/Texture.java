@@ -1,4 +1,4 @@
-package com.zikra.anemiascreen.ml;
+package com.esrat.anemiascreen.ml;
 
 /**
  * Texture descriptors ported from scikit-image, since OpenCV has no equivalent.

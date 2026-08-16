@@ -1,12 +1,7 @@
-package com.zikra.anemiascreen.ml;
+package com.esrat.anemiascreen.ml;
 
-import org.opencv.core.Core;
-import org.opencv.core.CvType;
 import org.opencv.core.Mat;
 import org.opencv.imgproc.Imgproc;
-
-import java.util.ArrayList;
-import java.util.List;
 
 /**
  * The 212-dimensional conjunctival descriptor, ported from {@code extract_features}

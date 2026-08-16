@@ -1,4 +1,4 @@
-package com.zikra.anemiascreen.db;
+package com.esrat.anemiascreen.db;
 
 import android.content.ContentValues;
 import android.content.Context;
@@ -16,7 +16,7 @@ import java.util.List;
  */
 public final class RecordsDb extends SQLiteOpenHelper {
 
-    private static final String FILE = "anemiascreen.db";
+    private static final String FILE = "com.efty.com.efty.anemiascreen.db";
     private static final int VERSION = 1;
     private static final String T = "scans";
 

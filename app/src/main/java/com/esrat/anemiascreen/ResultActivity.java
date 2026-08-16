@@ -1,4 +1,4 @@
-package com.zikra.anemiascreen;
+package com.esrat.anemiascreen;
 
 import android.Manifest;
 import android.app.Activity;
@@ -15,11 +15,11 @@ import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
 
-import com.zikra.anemiascreen.databinding.ActivityResultBinding;
-import com.zikra.anemiascreen.db.Backup;
-import com.zikra.anemiascreen.db.RecordsDb;
-import com.zikra.anemiascreen.db.ScanRecord;
-import com.zikra.anemiascreen.ml.Screening;
+import com.esrat.anemiascreen.databinding.ActivityResultBinding;
+import com.esrat.anemiascreen.db.Backup;
+import com.esrat.anemiascreen.db.RecordsDb;
+import com.esrat.anemiascreen.db.ScanRecord;
+import com.esrat.anemiascreen.ml.Screening;
 
 import java.io.ByteArrayOutputStream;
 import java.util.Locale;

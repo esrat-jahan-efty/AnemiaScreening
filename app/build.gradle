@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.zikra.anemiascreen'
+    namespace 'com.esrat.anemiascreen'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.zikra.anemiascreen"
+        applicationId "com.zikra.com.efty.com.efty.anemiascreen"
         minSdk 24
         targetSdk 34
         versionCode 1

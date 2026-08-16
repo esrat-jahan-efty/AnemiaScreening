@@ -1,4 +1,4 @@
-package com.zikra.anemiascreen.ml;
+package com.esrat.anemiascreen.ml;
 
 import android.content.Context;
 
@@ -15,7 +15,6 @@ import java.io.ByteArrayOutputStream;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.Locale;
-import java.util.Random;
 
 /**
  * Verifies that this Java port reproduces the Python training pipeline.

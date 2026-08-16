@@ -1,4 +1,4 @@
-package com.zikra.anemiascreen;
+package com.esrat.anemiascreen;
 
 import android.Manifest;
 import android.content.Intent;
@@ -21,9 +21,9 @@ import androidx.core.content.FileProvider;
 import androidx.exifinterface.media.ExifInterface;
 
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
-import com.zikra.anemiascreen.databinding.ActivityMainBinding;
-import com.zikra.anemiascreen.ml.Screening;
-import com.zikra.anemiascreen.ml.SelfTest;
+import com.esrat.anemiascreen.databinding.ActivityMainBinding;
+import com.esrat.anemiascreen.ml.Screening;
+import com.esrat.anemiascreen.ml.SelfTest;
 
 import org.opencv.android.OpenCVLoader;
 
@@ -112,7 +112,7 @@ public class MainActivity extends AppCompatActivity {
      * product itself, and acknowledged, before any result is shown.
      */
     private void showConsentOnce() {
-        SharedPreferences prefs = getSharedPreferences("anemiascreen", MODE_PRIVATE);
+        SharedPreferences prefs = getSharedPreferences("com.efty.com.efty.anemiascreen", MODE_PRIVATE);
         if (prefs.getBoolean("consent_v1", false)) return;
         new MaterialAlertDialogBuilder(this)
                 .setTitle(R.string.consent_title)
