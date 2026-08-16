@@ -7,7 +7,7 @@ android {
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.zikra.com.efty.com.efty.anemiascreen"
+        applicationId "com.esrat.anemiascreen"
         minSdk 24
         targetSdk 34
         versionCode 1
