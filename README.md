@@ -168,7 +168,7 @@ app/src/main/
 │   ├── hb_regressor.json    6.2 MB   700-tree Hb regressor
 │   ├── app_bundle.json               thresholds, bands, reported metrics
 │   └── selftest.json         10 KB   Python reference values
-├── java/com/zikra/anemiascreen/
+├── java/com/esrat/anemiascreen/
 │   ├── MainActivity.java             camera / gallery, centred photo card
 │   ├── ResultActivity.java           verdict, likelihood scale, advice, save
 │   ├── RecordsActivity.java          saved screenings; hold to edit / delete
